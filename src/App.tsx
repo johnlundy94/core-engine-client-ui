@@ -3,7 +3,7 @@ import "./App.css";
 import { ThemeProvider } from "@mui/material/styles";
 import muiTheme from "./styles/muiTheme";
 import Home from "./pages/Home";
-import Quote from "./pages/Quote";
+import ServiceRequest from "./pages/ServiceRequest";
 import Eden from "./pages/properties/Eden";
 import Elysian from "./pages/properties/Elysian";
 import Oasis from "./pages/properties/Oasis";
@@ -12,7 +12,7 @@ import Design from "./pages/services/Design";
 import Irrigation from "./pages/services/Irrigation";
 import Outdoor from "./pages/services/Outdoor";
 import BackToTop from "./components/BackToTop";
-import ToQuote from "./components/ToQuote";
+import ToServiceRequest from "./components/ToServiceRequest";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 const App: FC = () => {
@@ -21,12 +21,12 @@ const App: FC = () => {
       <ThemeProvider theme={muiTheme}>
         <BackToTop />
         <Router>
-          <ToQuote />
+          <ToServiceRequest />
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/outdoor" element={<Outdoor />} />
             <Route path="/irrigation" element={<Irrigation />} />
-            <Route path="/quote" element={<Quote />} />
+            <Route path="/service-request" element={<ServiceRequest />} />
             <Route path="/eden" element={<Eden />} />
             <Route path="/elysian" element={<Elysian />} />
             <Route path="/oasis" element={<Oasis />} />

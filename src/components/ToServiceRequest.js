@@ -36,12 +36,15 @@ ScrollTop.propTypes = {
   children: PropTypes.element.isRequired,
 };
 
-export default function ToQuote(props) {
+export default function ToServiceRequest(props) {
   return (
     <React.Fragment>
       <ScrollTop {...props}>
-        <Link to="/quote" style={{ textDecoration: "none", color: "#fbfbfb" }}>
-          GET A QUOTE
+        <Link
+          to="/service-request"
+          style={{ textDecoration: "none", color: "#fbfbfb" }}
+        >
+          REQUEST A SERVICE
         </Link>
       </ScrollTop>
     </React.Fragment>

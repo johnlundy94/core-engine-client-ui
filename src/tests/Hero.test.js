@@ -8,7 +8,9 @@ describe("Hero Component", () => {
     render(<Hero />);
 
     expect(screen.getByRole("link", { name: /Home/i })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /Quote/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: /ServiceRequest/i })
+    ).toBeInTheDocument();
     expect(
       screen.getByRole("link", { name: /Properties/i })
     ).toBeInTheDocument();

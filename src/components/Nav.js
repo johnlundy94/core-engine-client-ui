@@ -16,7 +16,7 @@ import { Link } from "react-router-dom";
 
 const pages = [
   { name: "Home", path: "/" },
-  { name: "Quote", path: "/quote" },
+  { name: "ServiceRequest", path: "/service-request" },
   { name: "Properties", path: "/serenity" },
   { name: "Services", path: "/design" },
 ];

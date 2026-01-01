@@ -12,7 +12,7 @@ function Hero() {
     <div className="hero-wrapper">
       <div className="hero-nav">
         <a href="/">Home</a>
-        <a href="/quote">Quote</a>
+        <a href="/service-request">Service Request</a>
         <a href="/serenity">Properties</a>
         <a href="/design">Services</a>
       </div>

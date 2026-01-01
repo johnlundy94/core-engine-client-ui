@@ -1,10 +1,10 @@
-import {FormData} from "../pages/Quote"
+import {FormData} from "../pages/ServiceRequest"
 
 export interface WSMessage {
-  action: "postQuote" | "getQuotes";
+  action: "postServiceRequest" | "getServiceRequests";
 //   Are we using two properties fir FormData?
   data?: FormData;
-  quote?: FormData
-  quoteId?: string;
+  serviceRequest?: FormData
+  serviceRequestId?: string;
   error?: string;
 }

@@ -41,10 +41,10 @@ function Footer() {
           Properties
         </Link>
         <Link
-          to="/quote"
+          to="/service-request"
           style={{ textDecoration: "none", color: "#fbfbfb", padding: 10 }}
         >
-          Quote
+          Service Request
         </Link>
       </div>
       <div className="footer-social">

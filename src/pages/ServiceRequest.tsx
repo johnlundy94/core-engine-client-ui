@@ -1,5 +1,5 @@
 import { FC, useState, useEffect, ChangeEvent, FormEvent } from "react";
-import "../styles/Quote.css";
+import "../styles/ServiceRequest.css";
 import { Link } from "react-router-dom";
 import {
   Dialog,
@@ -48,7 +48,7 @@ interface FormErrors {
   description: string;
 }
 
-const Quote: FC = () => {
+const ServiceRequest: FC = () => {
   const [formData, setFormData] = useState<FormData>({
     name: "",
     email: "",
@@ -110,7 +110,7 @@ const Quote: FC = () => {
       if (message.error) {
         setErrorMessage(message.error);
         setOpenErrorDialog(true);
-      } else if (message.quote) {
+      } else if (message.serviceRequest) {
         setOpenSuccessDialog(true);
       }
     });
@@ -148,7 +148,7 @@ const Quote: FC = () => {
 
     if (!hasErrors) {
       WebSocketManager.sendMessage({
-        action: "postQuote",
+        action: "postServiceRequest",
         data: formData,
       });
       setOpenSuccessDialog(true);
@@ -159,7 +159,7 @@ const Quote: FC = () => {
   };
 
   return (
-    <div className="Quote">
+    <div className="ServiceRequest">
       <Nav />
       <Dialog
         open={openSuccessDialog}
@@ -172,8 +172,8 @@ const Quote: FC = () => {
         </DialogTitle>
         <DialogContent>
           <DialogContentText id="alert-dialog-description">
-            Now that your quote has been submitted, take a look at the admin
-            site so you can see your quote submission and the functionality of
+            Now that your service request has been submitted, take a look at the admin
+            site so you can see your service request submission and the functionality of
             that site:{" "}
             <a
               href="https://verdantvisionslandscapingadmin.com/"
@@ -202,7 +202,7 @@ const Quote: FC = () => {
       </Dialog>
 
       <Dialog open={openErrorDialog} onClose={() => setOpenErrorDialog(false)}>
-        <DialogTitle>{"Error Submitting Quote"}</DialogTitle>
+        <DialogTitle>{"Error Submitting Service Request"}</DialogTitle>
         <DialogContent>
           <DialogContentText>{errorMessage}</DialogContentText>
         </DialogContent>
@@ -217,8 +217,8 @@ const Quote: FC = () => {
         </DialogActions>
       </Dialog>
 
-      <h1 className="quote-title">Reach Out To Us!</h1>
-      <div className="quote-form">
+      <h1 className="service-request-title">Reach Out To Us!</h1>
+      <div className="service-request-form">
         <FormControl component="form" onSubmit={handleSubmit} sx={{ m: 4 }}>
           <TextField
             label="Name"
@@ -353,4 +353,4 @@ const Quote: FC = () => {
   );
 }
 
-export default Quote;
+export default ServiceRequest;
